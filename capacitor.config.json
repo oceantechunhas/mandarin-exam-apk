@@ -1,0 +1,6 @@
+{
+  "appId": "com.mandarin.exammaster",
+  "appName": "Mandarin Exam",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Mandarin Final Exam Master (Written + Speaking)",
+  "short_name": "Mandarin Exam",
+  "description": "Aplikasi belajar & simulasi Ujian Tertulis (10 Paket, 450 Soal) + Ujian Speaking (130 Tanya-Jawab & 7 Monolog) Unit 01-12.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1E3A8A",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
