@@ -1,0 +1,46 @@
+name: Build Android APK (Mandarin Exam)
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout kode
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Setup Java 21 (untuk Capacitor 7 / Gradle)
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "21"
+
+      - name: Install Capacitor & Plugin Suara Native
+        run: npm install --no-audit --no-fund
+
+      - name: Buat proyek Android & sinkronisasi aset web
+        run: |
+          npx cap add android
+          python3 scripts/patch_android.py
+          npx cap sync android
+
+      - name: Build file APK (assembleDebug - siap instal langsung)
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Upload file APK agar bisa diunduh
+        uses: actions/upload-artifact@v4
+        with:
+          name: MandarinExam-Android-APK
+          path: android/app/build/outputs/apk/debug/app-debug.apk
