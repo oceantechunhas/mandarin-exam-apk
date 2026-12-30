@@ -1,7 +1,7 @@
 {
-  "name": "Mandarin Final Exam Master (Written + Speaking)",
-  "short_name": "Mandarin Exam",
-  "description": "Aplikasi belajar & simulasi Ujian Tertulis (10 Paket, 450 Soal) + Ujian Speaking (130 Tanya-Jawab & 7 Monolog) Unit 01-12.",
+  "name": "SWIFT Mandarin Exam Master — PT. Talenta Jawara Global",
+  "short_name": "SWIFT Mandarin",
+  "description": "Aplikasi belajar & simulasi Ujian Mandarin (Written + Speaking) oleh PT. TALENTA JAWARA GLOBAL - SWIFT Makassar. Developer: Fadly.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

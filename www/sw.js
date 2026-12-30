@@ -1,10 +1,12 @@
-const CACHE_NAME = "mandarin-exam-pwa-v1";
+const CACHE_NAME = "mandarin-exam-pwa-v3";
 const ASSETS = [
   "./",
   "./index.html",
+  "./supabase-config.js",
   "./manifest.json",
   "./icon-192.png",
-  "./icon-512.png"
+  "./icon-512.png",
+  "./swift-logo.png"
 ];
 
 self.addEventListener("install", (event) => {
